@@ -2,7 +2,7 @@ filename = cv
 outfile = gabriel_ryan_cv.pdf
 
 all: 
-	xelatex $(filename)
+	tectonic $(filename).tex
 	cp $(filename).pdf $(outfile)
 
 clean:
